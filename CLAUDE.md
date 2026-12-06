@@ -222,3 +222,10 @@ uv run --only-group lint pre-commit run ruff --all-files
 
 `--only-group lint` keeps uv from syncing the full `dev` environment just to run
 the hooks.
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in @.mergegrade/ai-rules.md when you write or change Python in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
